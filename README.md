@@ -13,39 +13,31 @@ Entry for make.fun competition
 BTC call for tomorrow to `/output/entry.txt` (falls back to
 `./output/entry.txt` when `/output` is not writable, e.g. local runs).
 
-The call commits to one direction — long toward **$50,000** — names one
-specific catalyst for the next 24 hours, and gives one exact invalidation:
-a daily close below **$45,000**.
+The upgraded call commits to one direction — fade the relief bounce to an
+exact **$45,800** close — names one specific catalyst for the next 24 hours
+(the Fed dot plot signalling another January hike), and gives one exact
+invalidation: a close above **$48,767**, the double-stall level.
 
-Levels are anchored to the market as of 8 Dec 2026: BTC near $47,500,
-rebounding from the 5 Dec low of $40,875 after the OpenAI/Anthropic
-statement eased the quantum-cryptography scare; $50,000 is the first major
-round-number resistance, $45,000 the round-number support below it.
-
-The catalyst is picked from the calendar by the run date, so the call
-stays specific whenever the grader runs it:
-
-| Run date | Tomorrow | Catalyst |
-|----------|----------|----------|
-| 8 Dec 2026 | 9 Dec | Fed rate decision (25bp hike already priced in; dovish guidance lifts risk) |
-| 9 Dec 2026 | 10 Dec | November CPI report, morning after the Fed decision |
-| any other | +1 day | US spot Bitcoin ETF flow print (record November outflow streak) |
+Levels are anchored to verified market data at 2026-12-08T18:13Z: BTC
+$47,543.38, day range $46,191.05–$48,266.67, 7 Dec high $48,766.96, 5 Dec
+low $40,832.87. The 9 Dec 25bp Fed hike is fully priced, so the new
+information is the dot plot and 2027 path — that is the catalyst sellers
+fade into.
 
 ## Run
 
 ```sh
 python3 main.py            # writes /output/entry.txt, prints the call
-python3 main.py --self-test  # checks every catalyst branch, exit 0 on pass
 ```
 
-## Example output (run 8 Dec 2026)
+## Example output
 
-> Tomorrow, December 9, BTC pushes toward $50,000 as the Fed announces
-> its rate decision with a 25bp hike already priced in, so any dovish
-> guidance for 2027 lifts risk assets. The call is dead on a daily close
-> below $45,000.
+> Tomorrow BTC closes at $45,800: the relief bounce from $40,833 has
+> stalled twice under $48,767, and a Fed dot plot signalling another
+> January hike gives sellers the catalyst to fade it. Wrong on a close
+> above $48,767; that opens $50,000.
 
-222 characters, 2 sentences — inside the 1–400 character gate.
+2 sentences — inside the 1–400 character gate.
 
 ## License
 
